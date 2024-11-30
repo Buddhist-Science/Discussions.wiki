@@ -1,6 +1,6 @@
 This technical documentation is intended to support future team collaboration and serve as a long-term knowledge resource for the development and maintenance of buddhistscience.net.
 
-# Provisioning a Cloud  (Recorded by Vorachet)
+# Provisioning a New AWS Cloud
 
 ## November 30, 2024
 
